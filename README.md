@@ -6,7 +6,7 @@
 
 ```text
 S.V.Ch. Siddardha
-B.Tech CSE (AI/ML) | SRM University-AP, India
+B.Tech CSE (AI/ML) | SRM University-AP
 Domain lead | Student placement committee
 
 Git | Bash | GitHub Actions | Python (test scripting)
