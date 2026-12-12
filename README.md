@@ -9,7 +9,6 @@
 
 <br clear="all" />
 
----
 
 ## ABOUT ME
 
@@ -69,6 +68,5 @@ A delivery-time prediction project using regression, data preprocessing and visu
 
 <!-- Add verified contact links when available. -->
 
----
 
 <sub>Exploring ideas through code, experimentation and collaboration.</sub>
