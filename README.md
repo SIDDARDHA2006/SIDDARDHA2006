@@ -1,4 +1,4 @@
-<img align="right" width="30%" src="assets/neural.svg" alt="Neural network illustration" />
+<img align="right" width="30%" src="assets/giphy.webp" alt="Anime animation" />
 
 # Siddardha Siddatapu.
 
