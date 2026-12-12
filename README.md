@@ -1,40 +1,54 @@
 # Hi, I'm Siddardha 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=64748B&amp;width=460&amp;lines=B.Tech+CSE+%7C+AI%2FML;Exploring+AI+through+projects;Learning+in+public" alt="B.Tech CSE | AI/ML; Exploring AI through projects; Learning in public" />
+**Computer Science · AI/ML · Building and learning in public**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1400&amp;color=64748B&amp;width=480&amp;lines=Exploring+AI+through+projects;Building+with+purpose;Learning+in+public" alt="Exploring AI through projects; Building with purpose; Learning in public" />
 
 ```text
 $ whoami
 S.V.Ch. Siddardha
-B.Tech CSE | AI/ML | Andhra Pradesh, India
-Domain lead, student placement committee
+B.Tech CSE (AI/ML) | SRM University-AP, India
+Domain lead | Student placement committee
 
 $ cat skills.txt
-Learning AI/ML through academic projects
+Git | Bash | GitHub Actions | Python (test scripting)
 
 $ ls projects/
-CampusVision AI
+CampusVision AI   LangBot (open-source contribution)
 ```
 
-## Currently working on
+## 01 / What I'm building
 
-**CampusVision AI** — a team academic project exploring sketch-to-photoreal campus rendering.
+### CampusVision AI
 
-I'm interested in learning through building, collaborating with teammates, and contributing to open source.
+**From campus sketches to photorealistic visualizations.**
 
-## Tech stack
+A team academic project exploring AI-assisted campus rendering through collaboration and experimentation.
 
-<!-- TODO: Confirm actual programming languages, tools and ML libraries. Replace this comment with a single skillicons.dev image using confirmed icon IDs. -->
+<!-- TODO: Add repository, demo, confirmed stack and individual contribution. -->
 
-## Featured projects & contributions
+## 02 / Open source
 
-| Project | What it does | Tech | Link |
-| --- | --- | --- | --- |
-| CampusVision AI | Sketch-to-photoreal campus renderer (team academic project) | AI/ML | <!-- TODO: Add repository link --> |
-| LangBot contribution | Proposed targeted handling of oversized Context7 refresh responses in CI | Bash, GitHub Actions | [PR #3537](https://github.com/langbot-app/LangBot/pull/3537) (submitted) |
+### [LangBot — Context7 CI workflow](https://github.com/langbot-app/LangBot/pull/3537)
 
-<!-- TODO: Add 2–4 confirmed personal repositories, descriptions and technologies. -->
+Proposed a targeted fix for oversized-library refresh errors while preserving failure behavior for unrelated HTTP errors.
 
-## GitHub activity
+- **6/6** simulated response-handling tests passed.
+- Static workflow validation passed; live library discovery returned HTTP 200.
+- Live refresh validation was not performed.
+
+[Issue #3534](https://github.com/langbot-app/LangBot/issues/3534) · [Pull request #3537](https://github.com/langbot-app/LangBot/pull/3537)
+
+## 03 / Tools & learning
+
+`Git` · `Bash` · `GitHub Actions` · `Python (test scripting)`
+
+Exploring AI/ML through academic work and practical projects.
+
+<!-- TODO: Confirm additional skills and add verified project repositories. -->
+
+## 04 / Development activity
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SIDDARDHA2006&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" />
@@ -51,9 +65,11 @@ I'm interested in learning through building, collaborating with teammates, and c
   <img src="https://raw.githubusercontent.com/SIDDARDHA2006/SIDDARDHA2006/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution grid" />
 </picture>
 
-## Contact
 
-<!-- TODO: Add confirmed LinkedIn URL and email address, then add static Shields.io badges linked to them. -->
-<!-- TODO: Add portfolio link if available. -->
+## 05 / Connect
 
-[Find me on GitHub](https://github.com/SIDDARDHA2006)
+Interested in learning, collaborating and building useful software.
+
+[GitHub](https://github.com/SIDDARDHA2006)
+
+<!-- TODO: Add confirmed LinkedIn, professional email and portfolio links. -->
