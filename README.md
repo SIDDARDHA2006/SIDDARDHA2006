@@ -5,15 +5,12 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1400&amp;color=64748B&amp;width=480&amp;lines=Exploring+AI+through+projects;Building+with+purpose;Learning+in+public" alt="Exploring AI through projects; Building with purpose; Learning in public" />
 
 ```text
-$ whoami
 S.V.Ch. Siddardha
 B.Tech CSE (AI/ML) | SRM University-AP, India
 Domain lead | Student placement committee
 
-$ cat skills.txt
 Git | Bash | GitHub Actions | Python (test scripting)
 
-$ ls projects/
 CampusVision AI   LangBot (open-source contribution)
 ```
 
